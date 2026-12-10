@@ -1,0 +1,27 @@
+{
+  "id": "/basira/",
+  "name": "بصيرة: الموسوعة الفقهية الميسّرة",
+  "short_name": "بصيرة",
+  "description": "فهرس الأبواب الفقهية لمرجع بصيرة — نسخة الفهرس العامة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/basira/",
+  "scope": "/basira/",
+  "display": "standalone",
+  "theme_color": "#063426",
+  "background_color": "#faf6ed",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
